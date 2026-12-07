@@ -608,6 +608,24 @@
       line-height: 1.5;
     }
 
+    .transfer-accounts {
+      padding: 0.85rem 1rem;
+      border: 1px solid rgba(214, 181, 109, 0.25);
+      border-radius: 12px;
+      background: rgba(5, 5, 4, 0.45);
+      color: rgba(245, 240, 229, 0.82);
+      font-size: 0.85rem;
+      line-height: 1.7;
+    }
+
+    .transfer-accounts ul {
+      margin: 0.35rem 0 0 1.1rem;
+    }
+
+    .transfer-accounts strong {
+      color: var(--gold-light);
+    }
+
     .file-input {
       position: absolute;
       width: 1px;
@@ -1108,6 +1126,14 @@
             </div>
 
             <div class="form-group full-width payment-details" id="paymentDetails" aria-hidden="true">
+              <div class="transfer-accounts">
+                <strong>Silakan transfer ke salah satu rekening berikut:</strong>
+                <ul>
+                  <li><strong>ALLO BANK:</strong> 085697397649 a.n. Haliza Dyah Lutfi</li>
+                  <li><strong>GOPAY:</strong> 085697397649 a.n. Metawin</li>
+                  <li><strong>BANK MEGA SYARIAH:</strong> 1000281912 a.n. UMBK</li>
+                </ul>
+              </div>
               <label for="buktiPembayaran">Bukti Transfer <span class="required">*</span></label>
               <p class="payment-note">Unggah foto atau PDF bukti transfer. Pastikan informasi pada bukti terbaca jelas.</p>
               <input
